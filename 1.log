@@ -1,0 +1,63 @@
+2026-01-13 12:05:07,269/task3.py/ERROR/ap.log not found
+2026-01-13 12:26:11,416/task3.py/INFO/filename is empty
+2026-01-13 13:31:25,108/task3.py/INFO/starting the app.log check
+2026-01-13 13:31:25,109/task3.py/INFO/app.log check completed
+2026-01-13 13:31:25,109/task3.py/INFO/starting data reading
+2026-01-13 13:31:25,109/task3.py/INFO/Data reading completed
+2026-01-13 13:31:25,110/task3.py/INFO/starting the processing
+2026-01-13 13:31:25,111/task3.py/INFO/processing completed
+2026-01-13 13:33:44,065/task3.py/INFO/starting the app.log check
+2026-01-13 13:33:44,065/task3.py/INFO/app.log check completed
+2026-01-13 13:33:44,065/task3.py/INFO/starting data reading
+2026-01-13 13:33:44,065/task3.py/INFO/Data reading completed
+2026-01-13 13:33:44,068/task3.py/INFO/starting the processing
+2026-01-13 13:33:44,070/task3.py/INFO/processing completed
+2026-01-13 14:06:35,042/task3.py/INFO/starting the app.log check
+2026-01-13 14:06:35,042/task3.py/INFO/app.log check completed
+2026-01-13 14:06:35,042/task3.py/INFO/starting data reading
+2026-01-13 14:06:35,042/task3.py/INFO/Data reading completed
+2026-01-13 14:06:35,042/task3.py/INFO/starting the processing
+2026-01-13 14:06:35,044/task3.py/INFO/processing completed
+2026-01-13 14:07:06,774/task3.py/INFO/starting the app.log check
+2026-01-13 14:07:06,774/task3.py/INFO/app.log check completed
+2026-01-13 14:07:06,775/task3.py/INFO/starting data reading
+2026-01-13 14:07:06,775/task3.py/INFO/Data reading completed
+2026-01-13 14:07:06,775/task3.py/INFO/starting the processing
+2026-01-13 14:07:06,777/task3.py/INFO/processing completed
+2026-01-13 14:07:06,794/task3.py/INFO/data is saved in csv in data.csv
+2026-01-13 14:38:44,699/task4.py/INFO/starting the app.log check
+2026-01-13 14:38:44,700/task4.py/INFO/app.log check completed
+2026-01-13 14:38:44,700/task4.py/INFO/starting data reading
+2026-01-13 14:38:44,700/task4.py/INFO/Data reading completed
+2026-01-13 14:38:44,700/task4.py/INFO/starting the processing
+2026-01-13 14:38:44,712/task4.py/INFO/processing completed
+2026-01-13 14:39:03,960/task4.py/INFO/starting the app.log check
+2026-01-13 14:39:03,960/task4.py/INFO/app.log check completed
+2026-01-13 14:39:03,960/task4.py/INFO/starting data reading
+2026-01-13 14:39:03,960/task4.py/INFO/Data reading completed
+2026-01-13 14:39:03,960/task4.py/INFO/starting the processing
+2026-01-13 14:39:03,964/task4.py/INFO/processing completed
+2026-01-13 14:42:04,321/task4.py/INFO/starting the app.log check
+2026-01-13 14:42:04,321/task4.py/INFO/app.log check completed
+2026-01-13 14:42:04,321/task4.py/INFO/starting data reading
+2026-01-13 14:42:04,321/task4.py/INFO/Data reading completed
+2026-01-13 14:42:04,321/task4.py/INFO/starting the processing
+2026-01-13 14:42:04,323/task4.py/INFO/processing completed
+2026-01-13 14:42:21,703/task4.py/INFO/starting the app.log check
+2026-01-13 14:42:21,703/task4.py/INFO/app.log check completed
+2026-01-13 14:42:21,703/task4.py/INFO/starting data reading
+2026-01-13 14:42:21,703/task4.py/INFO/Data reading completed
+2026-01-13 14:42:21,703/task4.py/INFO/starting the processing
+2026-01-13 14:42:21,705/task4.py/INFO/processing completed
+2026-01-13 14:43:39,534/task4.py/INFO/starting the app.log check
+2026-01-13 14:43:39,534/task4.py/INFO/app.log check completed
+2026-01-13 14:43:39,534/task4.py/INFO/starting data reading
+2026-01-13 14:43:39,534/task4.py/INFO/Data reading completed
+2026-01-13 14:43:39,534/task4.py/INFO/starting the processing
+2026-01-13 14:43:39,536/task4.py/INFO/processing completed
+2026-01-13 14:43:58,690/task4.py/INFO/starting the app.log check
+2026-01-13 14:43:58,690/task4.py/INFO/app.log check completed
+2026-01-13 14:43:58,690/task4.py/INFO/starting data reading
+2026-01-13 14:43:58,691/task4.py/INFO/Data reading completed
+2026-01-13 14:43:58,691/task4.py/INFO/starting the processing
+2026-01-13 14:43:58,692/task4.py/INFO/processing completed
